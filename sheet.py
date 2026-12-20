@@ -18,14 +18,13 @@ ROLE = "Systems and AI engineer"
 ABOUT = ("I build voice pipelines, agent runtimes and backends, "
          "and run the models locally when I can.")
 WORK = [
-    ("Kural", "Voice pipeline from microphone to reply. Every model runs on local CPU.", "Node.js"),
+    ("Tokenly Health", "Inpatient billing for hospitals, as an offline Windows desktop app.", "TypeScript"),
+    ("Kural", "Voice pipeline from speech to reply. Can run fully on local CPU.", "Node.js"),
     ("Mako", "Moves Claude Code sessions between machines and teammates, encrypted at rest.", "Go"),
-    ("Roadmap agent", "ReAct loop with validated tool calls and a fixed token budget.", "TypeScript"),
-    ("Suvadi", "Browser extension that saves chat history to your own disk.", "JavaScript"),
+    ("JumpJob", "Re-angles your resume to a job posting. Nothing is invented.", "TypeScript"),
 ]
 CAPTION = ("How Kural decides a speaker has finished. It opens after 100 ms at or above 0.5 "
            "and closes after 300 ms at or below 0.3. Illustrative input, real thresholds.")
-FOOT = ("Founder, Tokenly", "Why before how.")
 
 THEMES = {
     "dark": dict(ink="#dcdfd3", muted="#959b8b", rule="#3a4038", accent="#b3bb82"),
@@ -190,9 +189,7 @@ def wide(theme):
         s.text(840, y + 26, lang, 12, "muted", anchor="end")
         y += 41
     s.line(0, y, 840, y, "ink", 1)
-    s.text(0, y + 26, FOOT[0], 13, "muted")
-    s.text(840, y + 26, FOOT[1], 13, "muted", anchor="end")
-    s.save(f"sheet-wide-{theme}.svg", y + 36)
+    s.save(f"sheet-wide-{theme}.svg", y + 2)
 
 
 def narrow(theme):
@@ -209,9 +206,7 @@ def narrow(theme):
         s.text(400, y + 27, lang, 13, "muted", anchor="end")
         y = s.para(0, y + 51, what, 15, 400, 22) + 18
     s.line(0, y, 400, y, "ink", 1)
-    s.text(0, y + 27, FOOT[0], 14, "muted")
-    s.text(400, y + 27, FOOT[1], 14, "muted", anchor="end")
-    s.save(f"sheet-narrow-{theme}.svg", y + 38)
+    s.save(f"sheet-narrow-{theme}.svg", y + 2)
 
 
 for t in THEMES:
