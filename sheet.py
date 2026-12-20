@@ -18,7 +18,7 @@ ROLE = "Systems and AI engineer"
 ABOUT = ("I build voice pipelines, agent runtimes and backends, "
          "and run the models locally when I can.")
 WORK = [
-    ("Tokenly Health", "Inpatient billing for hospitals, as an offline Windows desktop app.", "TypeScript"),
+    ("TokenlyHealth", "Inpatient billing for hospitals, as an offline Windows desktop app.", "TypeScript"),
     ("Kural", "Voice pipeline from speech to reply. Can run fully on local CPU.", "Node.js"),
     ("Mako", "Moves Claude Code sessions between machines and teammates, encrypted at rest.", "Go"),
     ("JumpJob", "Re-angles your resume to a job posting. Nothing is invented.", "TypeScript"),
